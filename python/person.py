@@ -11,6 +11,15 @@ class Person:
         else:
             return self.name[user_id]
 
+    def count(self):
+        return len(self.name)
+
+    def remove_name(self, user_id):
+        if user_id >= len(self.name):
+            return False
+        self.name.pop(user_id)
+        return True
+
 
 if __name__ == '__main__':
     person = Person()

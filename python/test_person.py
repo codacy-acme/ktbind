@@ -22,5 +22,11 @@ class Testing(unittest.TestCase):
         person.set_name('yay2')
         self.assertEqual(person.get_name(0), 'yay2')
 
+    def test_count(self):
+        person = Person()
+        before = person.count()
+        person.set_name('counted')
+        self.assertEqual(person.count(), before + 1)
+
 if __name__ == '__main__':
     unittest.main()
